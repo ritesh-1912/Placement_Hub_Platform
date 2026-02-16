@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification Tracker — Stop Missing The Right Jobs</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="app">
+  <header class="app-nav" id="app-nav" role="navigation">
+    <a href="index.html" class="app-nav__brand">Job Notification Tracker</a>
+    <ul class="app-nav__links">
+      <li><a href="/">Hub</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="saved.html">Saved</a></li>
+      <li><a href="digest.html">Digest</a></li>
+      <li><a href="settings.html">Settings</a></li>
+      <li><a href="proof.html">Proof</a></li>
+    </ul>
+    <button type="button" class="app-nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span class="app-nav__toggle-icon"></span>
+    </button>
+  </header>
+  <main class="app-main">
+    <section class="landing" aria-labelledby="landing-headline">
+      <h1 id="landing-headline" class="landing__headline">Stop Missing The Right Jobs.</h1>
+      <p class="landing__subtext">Precision-matched job discovery delivered daily at 9AM.</p>
+      <div class="landing__cta">
+        <a href="settings.html" class="kn-btn kn-btn--primary">Start Tracking</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('nav-toggle').addEventListener('click', function () {
+      document.getElementById('app-nav').classList.toggle('is-open');
+    });
+  </script>
+</body>
+</html>
